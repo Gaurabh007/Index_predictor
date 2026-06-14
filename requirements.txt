@@ -1,0 +1,8 @@
+numpy==1.23.5
+pandas
+scikit-learn
+matplotlib
+joblib
+# tensorflow==2.10.0
+tensorflow==2.8
+protobuf==3.19.6
